@@ -190,7 +190,7 @@ impl TcgEfiSpecIdEvent {
 /***
     TCG TCG_EfiSpecIdEventAlgorithmSize defined at
     https://trustedcomputinggroup.org/wp-content/uploads/EFI-Protocol-Specification-rev13-160330final.pdf.
-    Definiton:
+    Definition:
     typedef struct tdTCG_EfiSpecIdEventAlgorithmSize {
         UINT16 algorithmId;
         UINT16 digestSize;
