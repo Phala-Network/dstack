@@ -226,7 +226,7 @@ SUBNET_INDEX=0
 # My URL. The URL will be synced to other nodes in the cluster so that each node can discover other nodes.
 MY_URL=https://gateway.test2.dstack.phala.network:9202
 
-# Bootnode URL. If you want to deploy a multi-node dstack-gateway cluster, set the bootnode URL to the URL of another node already deployed or planed to be deployed later.
+# Bootnode URL. If you want to deploy a multi-node dstack-gateway cluster, set the bootnode URL to the URL of another node already deployed or planned to be deployed later.
 BOOTNODE_URL=https://gateway.test2.dstack.phala.network:9202
 
 # DStack OS image name
