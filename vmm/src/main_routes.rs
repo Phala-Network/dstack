@@ -144,7 +144,7 @@ fn vm_logs(
 
         loop {
             // This is a workaround for https://github.com/rwf2/Rocket/issues/2888
-            // However, If is is accessed via vscode's port forwarding, it will still get trouble:
+            // However, If it is accessed via vscode's port forwarding, it will still get trouble:
             // https://github.com/microsoft/vscode-remote-release/issues/3561
             let next = match timeout(Duration::from_secs(60), tailer.next()).await {
                 Ok(next) => next,
